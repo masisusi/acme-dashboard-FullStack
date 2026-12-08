@@ -13,6 +13,8 @@ const sql = postgres(process.env.POSTGRES_URL!, { ssl: 'require' });
 
 export async function fetchRevenue() {
   try {
+    // TODO: Revisit Blocking Route warning when course covers Streaming/Suspense
+    
     // Artificially delay a response for demo purposes.
     // Don't do this in production :)
 

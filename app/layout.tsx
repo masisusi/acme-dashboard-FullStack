@@ -1,10 +1,24 @@
 
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { inter } from '@/app/ui/fonts'
 
 import "./globals.css";
 
-// NÄMÄ OLI VALMIINA POHJASSA, VOI OTTAA KÄYTTÖÖN JOS TARVITSEE!!
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en">
+      <body className={`${inter.className} antialiased`}>{children}</body>
+    </html>
+  );
+}
+
+/* NÄMÄ OLI VALMIINA POHJASSA, VOI OTTAA KÄYTTÖÖN JOS TARVITSEE!!
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -31,17 +45,5 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     </html>
   );
 }
-
-/*
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <html lang="en">
-      <body>{children}</body>
-    </html>
-  );
-}
 */
+
