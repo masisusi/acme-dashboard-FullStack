@@ -11,7 +11,6 @@ import { Button } from './button';
 import { useActionState } from 'react';
 import { authenticate } from '@/app/lib/actions';
 import { useSearchParams } from 'next/navigation';
-import { Underdog } from 'next/font/google';
 
 export default function LoginForm() {
   const searchParams = useSearchParams();

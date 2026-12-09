@@ -7,7 +7,6 @@ import {
   RevenueChartSkeleton,
   LatestInvoicesSkeleton,
   CardsSkeleton,
-  CardSkeleton,
 } from '@/app/ui/skeletons';
 import { Metadata } from 'next';
 
