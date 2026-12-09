@@ -1,6 +1,6 @@
 # ACME Dashboard - FullStack
 
-Live Demo: https://acme-dashboard-full-stack.vercel.app/dashboard
+Live Demo: https://acme-dashboard-full-stack.vercel.app
 
 A full-stack dashboard application built with Next.js, PostgreSQL, and NextAuth/Auth.js following the official Next.js Dashboard tutorial.
 
